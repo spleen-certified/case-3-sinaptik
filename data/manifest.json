@@ -1,0 +1,44 @@
+[
+  {
+    "file": "orders.csv",
+    "rows": 136006,
+    "source_sha256": "86a5e2f03f34ca69d2c60ba98d039a540f7e1620b5e3fe50837bfe0f28694adb",
+    "prepared_sha256": "c08a7e2bf832525588ce5d0b88becb1e62434762163bea96976493cd600a812c"
+  },
+  {
+    "file": "subscribe.csv",
+    "rows": 69968,
+    "source_sha256": "90ea62d2f01d6a750a04c091dbdf51f4e5e357aa6d8281ee8816813302d3c0cd",
+    "prepared_sha256": "636efa03682463ece0b61de4cb8e389a947b907617599542593af91d4332b8ed"
+  },
+  {
+    "file": "product.csv",
+    "rows": 5,
+    "source_sha256": "0e578735f1f6ce662b5fb64b7c6b923be9406178013ccabd51f6a2ffab8968d0",
+    "prepared_sha256": "c9be1a329d4cb9d3774d197206712723c8b603154e8edad8e68d91a654450964"
+  },
+  {
+    "file": "product_trial.csv",
+    "rows": 1,
+    "source_sha256": "6dd2fbb05227d2f517b68161010ba6562e40d9085e1cc057b6dfd1673b9ac2c7",
+    "prepared_sha256": "96c54974c2101ee7a00558b9b29a394dc2990d2491b2738058bc0ace9415fc9e"
+  },
+  {
+    "file": "product_periods.csv",
+    "rows": 4,
+    "source_sha256": "76d8d3bcb68889758493f1090d607126bb7f204b5fffceee7ede9b4a765cf9f6",
+    "prepared_sha256": "412974c0ef8188b55c5e3c7b9a8ac06e019396938bc8eb3e6c7c31af1d6cf6f0"
+  },
+  {
+    "file": "payment_providers.csv",
+    "rows": 4,
+    "source_sha256": "7fdc59920a677858da915c5c4045772d89645285c78b29a490c9638293296dd7",
+    "prepared_sha256": "d0a0482851e727bcd2c8536ff91b38b165c640e88319e89ca9269a1f51a10cb0"
+  },
+  {
+    "file": "transactions.csv",
+    "rows": 124863,
+    "source_sha256": "27323e2053aafd4762dc6700c255a11a184dd60bdf677e84249015480490c426",
+    "prepared_sha256": "ab43911f61a00d19e5afb5bed934cc808fa115ece9e23ec243e2fb2aef178af4"
+  }
+]

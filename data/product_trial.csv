@@ -1,0 +1,2 @@
+id,product_id,amount,currency,duration,enabled,duration_days
+1,5,1.00,USD,72,t,3
