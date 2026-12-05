@@ -1,0 +1,37 @@
+{
+  "orders": 136006,
+  "users_with_orders": 41240,
+  "subscriptions": 69968,
+  "transactions": 124863,
+  "order_statuses": {
+    "paid": 69942,
+    "failed": 53929,
+    "pending": 12135
+  },
+  "first_order": "2025-04-17 12:23:38.983054",
+  "last_order": "2026-09-29T11:42:30.500979",
+  "paid_nontrial_orders": 47489,
+  "paid_nontrial_users": 19284,
+  "successful_trial_orders": 22198,
+  "successful_trial_users": 22193,
+  "buyers_without_earlier_observed_trial": 6847,
+  "buyers_without_earlier_observed_trial_share": 0.3550611906243518,
+  "median_days_trial_to_purchase": 3.0011124118287036,
+  "trial_to_paid_under_3d": 272,
+  "trial_to_paid_n": 12437,
+  "mature_30d_trial_users": 18605,
+  "converted_30d": 10380,
+  "repeated_trial_users": 5,
+  "quality": {
+    "subscription_orders_missing": 0,
+    "transaction_orders_missing": 0,
+    "paid_orders_without_subscription": 3,
+    "paid_orders_without_transaction": 1,
+    "transaction_statuses": {
+      "failed": 53927,
+      "completed": 69686,
+      "pending": 1250
+    },
+    "duplicate_transaction_ids": 0
+  }
+}
